@@ -19,6 +19,8 @@ The utility supports two modes of operation:
 - Classic CLI: Perfect for use in scripts, automation, and executing standalone commands.
 - TUI (Text User Interface): An interactive text-based interface for more convenient management.
 
+![cdnscli TUI demo: browsing zones and editing a DNS record](docs/demo/tui.gif)
+
 #### Key Features
 
 - Manage zones and resource records: add, modify, and delete them.
