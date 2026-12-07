@@ -5,8 +5,6 @@
 [![Build Status](https://img.shields.io/github/actions/workflow/status/mixanemca/cdnscli/ci.yml?branch=main&style=flat-square&label=build)](https://github.com/mixanemca/cdnscli/actions)
 [![Go Report Card](https://goreportcard.com/badge/github.com/mixanemca/cdnscli?style=flat-square)](https://goreportcard.com/report/github.com/mixanemca/cdnscli)
 
-> **Note**: This tool is under active development.
-
 Cloud DNS CLI - manage DNS records across multiple providers!
 
 ## What is it?
